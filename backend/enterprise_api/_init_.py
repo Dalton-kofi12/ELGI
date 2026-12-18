@@ -1,1 +1,8 @@
 """ELGI Enterprise API application package."""
+from app.models.organisation import Organisation
+from app.models.user import User
+
+__all__ = [
+    "Organisation",
+    "User",
+]
