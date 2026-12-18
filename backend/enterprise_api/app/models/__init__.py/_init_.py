@@ -1,4 +1,4 @@
-from ]"""ELGI Enterprise API application models."""
+"""ELGI Enterprise API application models."""
 
 from app.models.organisation import Organisation
 from app.models.user import User
